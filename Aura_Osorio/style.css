@@ -1,0 +1,41 @@
+* {
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+}
+
+/* Paleta de colores ajustada: Azul Petróleo/Médico */
+.bg-primary {
+    background-color: #1a5276 !important; 
+}
+
+.text-primary {
+    color: #1a5276 !important;
+}
+
+.text-info {
+    color: #5dade2 !important; /* Azul más claro para resaltar iconos */
+}
+
+/* Efectos de tarjetas */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 8px;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Bordes y espaciados */
+.border-primary {
+    border-color: #1a5276 !important;
+}
+
+#pdf-content {
+    overflow: hidden;
+    border-radius: 10px;
+}
